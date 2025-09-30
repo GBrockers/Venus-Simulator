@@ -1,17 +1,14 @@
 # Venus Simulator (Unity)
 
-Physics Simulation of venus surface and elemental reactions based on surface tension and degredation. Built in Unity.
+<This is a Venusian simulator that shows elemental reactions with earth materials and what reactions would take place, use P to play, F to lock in and out and U to move between, also use arrows to speed up and slow down.>
 
-## Run the Build
-- macOS / Windows builds available 
-- Recommended resolution: 1920×1080; Fullscreen or Maximized Window.
+## How to open
+1. Clone or download this repo.
+2. In **Unity Hub**, click **Add** and select this folder (it contains `Assets/`, `Packages/`, `ProjectSettings/`).
+3. Open with Unity version <your version>.
 
-## Open the Source in Unity
-- Unity version: 2021.x (or your version)
-- Open this repo folder in Unity (contains `Assets/`, `Packages/`, `ProjectSettings/`).
+## Demo video
+▶️ Play on Mp4 for presentation of video  
 
-## Demo Video
-- Download: demo.mp4
-
-## Notes (UI scaling on Mac)
-- On Retina displays the UI may look zoomed. Set resolution to **1920×1080** for correct layout.
+## Display note (Mac/Retina UI)
+If UI looks zoomed, set resolution to **1920×1080** and use **Fullscreen/Maximized Window**.
