@@ -8,7 +8,7 @@
 3. Open with Unity version <your version>.
 
 ## Demo video
-▶️ Play on Mp4 for presentation of video  
+Play on Mp4 for presentation of video  
 
-## Display note (Mac/Retina UI)
+## Display note 
 If UI looks zoomed, set resolution to **1920×1080** and use **Fullscreen/Maximized Window**.
